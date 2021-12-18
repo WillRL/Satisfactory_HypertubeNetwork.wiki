@@ -45,7 +45,7 @@ You also want to locate somewhere for the main computer to sit. This computer wi
 The point of getting a general idea here is so that you can know roughly how many nodes and how they will connect up. This will help you construct the network in the game. Otherwise, you may end up redoing parts previously done.
 
 Here is my network
-![My network](https://i.imgur.com/KlEiP53.png)
+![My network](https://i.imgur.com/DAWxmxw.png)
 
 ### Step 2
 Once you have this, we can place down our main computer at our desired location and copy and paste in the code from [MainComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/MainComputer_InGame.lua). Take node of the first two non-comment lines here. 
