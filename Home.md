@@ -105,7 +105,7 @@ _local NAME = nil_
 **VERTEX** is the number of this vertex.
 Since this is our first node, VERTEX should be equal to 1.
 
-**CONNECTIONS** represent the connections to other vertex's. From step 1, if you know what node numbers this first node will connect to, then add them into the list. For the sake of this tutorial, I need to connect node 4, 3 and 2 to node 1, so for me, connections would be {2, 3, 4} for node 1.
+**CONNECTIONS** represent the connections to other vertices. From step 1, if you know what node numbers this first node will connect to, then add them into the list. For the sake of this tutorial, I need to connect node 4, 3 and 2 to node 1, so for me, connections would be {2, 3, 4} for node 1.
 
 **NAME** represents the nickname for this node. Leave this as nil unless this node is going to be a destination!
 
