@@ -38,6 +38,9 @@ The goal of this project was to create a simple network system and standard that
 
 * Currently, every auxiliary computer must be connected to the main computer through a network router (and cables of course). However, in the future, there may be wireless network messages, which is all that is needed for this to work. Until then, you need to connect everything together.
 
+* Main computer requires CPU, EEPROM, FLOPPY DISK, INTERNET CARD, and NETWORK CARD
+* Auxiliary computers requires CPU, EEPROM, FLOPPY DISK, INTERNET CARD, NETWORK CARD and if using screens, a GPU.
+
 ### Step 1
 The first step is to get a general idea of what you want the network to look like. You can do this by drawing your own node graph.
 You also want to locate somewhere for the main computer to sit. This computer will do most of the computation and coordinate the different nodes.
