@@ -83,6 +83,7 @@ Here is the 4-junction node again but with all the cables in view.
 Now, we need to copy and paste the code from [AuxiliaryComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/AuxiliaryComputer_InGame.lua) into the computer.
 
 Take note of the lines
+
 _local VERTEX = nil_
 
 _local CONNECTIONS = {}_
@@ -136,6 +137,7 @@ _local NAME = nil_
 Repeat the same step for node 3 and node 4.
 
 For clarity, at node 3, the code should be
+
 _local VERTEX = 3_
 
 _local CONNECTIONS = {1}_
@@ -143,6 +145,7 @@ _local CONNECTIONS = {1}_
 _local NAME = nil_
 
 and node 4
+
 _local VERTEX = 4_
 
 _local CONNECTIONS = {1}_
