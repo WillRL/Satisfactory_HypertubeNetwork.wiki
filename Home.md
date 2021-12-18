@@ -140,7 +140,7 @@ _local NAME = nil_
 # INSERT PHOTO HERE
 
 ### Step 5
-Repeat the same step for node 3 and node 4.
+Repeat step 4 for node 3 and node 4.
 
 For clarity, at node 3, the code should be
 
@@ -161,7 +161,7 @@ _local NAME = nil_
 Since nodes 2, 3 and 4 all are degree's of 1, meaning we only have one edge (The edge that connects to node 1)
 
 ### Step 6
-Now that this is all done, our network should look something like this
+Now that this is all done, our network should look something like this.
 # INSERT PHOTO
 
 We can now assign destinations, ideally, this would be done at the same time as we create our nodes, but for this tutorial, we do this last
