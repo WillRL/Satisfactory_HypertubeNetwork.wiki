@@ -63,7 +63,7 @@ If we have not unlocked this yet, then we leave it as false. Instead of large sc
 
 The second line is the initial amount of nodes to create within the Adjacency Matrix. This is not too important as each time you add in a node, the main computer makes sure that there are enough nodes in the adjacency matrix by adding more as it goes. However, this is not tested thoroughly yet, so just in case, set the SIZE to approximately the amount of nodes you will have.
 
-Every time you turn off and on this computer, it will pull the latest version from Github. If this is not desired, then remove lines 22 through to 40. 
+Every time you turn off and on this computer, it will pull the latest version from Github. If this is not desired, then remove lines 22 through to 40. (Similarily, same goes for auxiliary computers) 
 
 We also need to hook up a panel (Name the panel "Panel" with the network monitor) with 2 buttons to this main computer. One at the bottom left, and one on the top right corner.
 The bottom left button will trigger a reset. It will tell all auxiliary computers to re-initialise and send their data to the main computer.
