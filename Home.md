@@ -181,7 +181,8 @@ Now that this is all done, our network should look something like this.
 
 Note that, the green numbers are the nickname/group of the switches that it is nearest to. 
 
-We can now assign destinations, ideally, this would be done at the same time as we create our nodes, but for this tutorial, we do this last
+We can now assign destinations, ideally, this would be done at the same time as we create our nodes, but for this tutorial, we do this last.
+
 From our node graph image, we can see that nodes 2, 3 and 4 are all degrees of 1. This means that nodes 2, 3 and 4 can be destinations, which are connected together by node 1.
 
 So head over to node 2, we can now edit the NAME variable.
