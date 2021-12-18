@@ -126,8 +126,8 @@ This should be repeated for node 2 as well. As in, head over to the power switch
 
 In summary;
 The power switch's name must be named such that 
-a) Its name appears in the CONNECTION, as such, its name MUST be NUMBERS ONLY
-b) Its name is equal to the vertex it connects to. E.G If this power switch is connected to the entrance that goes to vertex 7, then the name of the power switch must be 7.
+* Its name appears in the CONNECTION, as such, its name MUST be NUMBERS ONLY
+* Its name is equal to the vertex it connects to. E.G If this power switch is connected to the entrance that goes to vertex 7, then the name of the power switch must be 7.
 
 The auxiliary computers code here should look like this at node 2
 
