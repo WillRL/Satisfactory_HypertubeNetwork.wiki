@@ -45,7 +45,7 @@ You also want to locate somewhere for the main computer to sit. This computer wi
 The point of getting a general idea here is so that you can know roughly how many nodes and how they will connect up. This will help you construct the network in the game. Otherwise, you may end up redoing parts previously done.
 
 Here is my network
-# INSERT PHOTO
+![My network](https://i.imgur.com/gQUmUmp.png)
 
 ### Step 2
 Once you have this, we can place down our main computer at our desired location and copy and paste in the code from [MainComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/MainComputer_InGame.lua). Take node of the first two non-comment lines here. 
@@ -62,16 +62,19 @@ The second line is the initial amount of nodes to create within the Adjacency Ma
 
 Every time you turn off and on this computer, it will pull the latest version from Github. If this is not desired, then remove lines 22 through to 40. 
 
-We also need to hook up a panel with 2 buttons to this main computer. One at the bottom left, and one on the top right corner.
+We also need to hook up a panel (Name the panel "Panel" with the network monitor) with 2 buttons to this main computer. One at the bottom left, and one on the top right corner.
 The bottom left button will trigger a reset. It will tell all auxiliary computers to re-initialise and send their data to the main computer.
 The top right button will cause all auxiliary computers to restart. Meaning, they will shut down, then turn on. This is more of a hard restart and is used as a software update. (Pulls the latest code into auxiliary computers)
 
-# INSERT PHOTO
+![Button layout for main computer](https://i.imgur.com/z17XKc3.jpg)
+
+
 ### Step 3
 We can now set up our first node!
 To create a simple node, all we need to do is to create a junction, some examples are shown below.
 
-# INSERT PHOTO HERE
+![Degree 4 node (4 way junction)](https://i.imgur.com/w2H6kX2.jpg)
+![Degree 10 node (10 way junction)](https://i.imgur.com/URQYEZo.jpg)
 
 One auxiliary computer is required for each node.
 The auxiliary computer must be connected to the main computer through a network router and cables.
@@ -80,7 +83,9 @@ Each power switch needs to be connected to the auxiliary computer.
 
 
 Here is the 4-junction node again but with all the cables in view.
-# INSERT PHOTO HERE
+
+![4 Way junction with cables](https://i.imgur.com/2VVwuQB.jpg)
+
 Now, we need to copy and paste the code from [AuxiliaryComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/AuxiliaryComputer_InGame.lua) into the computer.
 
 Take note of the lines
@@ -98,7 +103,7 @@ Since this is our first node, VERTEX should be equal to 1.
 
 **NAME** represents the nickname for this node. Leave this as nil unless this node is going to be a destination!
 
-My configuration would be:
+My configuration for node 1 would be:
 
 _local VERTEX = 1_
 
@@ -106,17 +111,19 @@ _local CONNECTIONS = {2, 3, 4}_
 
 _local NAME = nil_
 
-Once this is done, turn on the computer, then head over to the main computer, and in the console, there should be some information received from our new node!
+Once this is done, turn on the aux computer, then head over to the main computer, and in the console, there should be some information received from our new node!
 
-Here are some examples
-# INSERT PHOTO HERE
+Here is what you should see
+
+![Recieved Data](https://i.imgur.com/b1VmuWL.jpg)
 
 ### Step 4
 We will now create a second node.
 Follow step 3 again.
 
 Once we have created our second node, we now also want to connect our second node to our first node like below:
-# INSERT PHOTO HERE
+
+![Second node connected to first node](https://i.imgur.com/06ICURx.jpg)
 
 We can see here that an edge has been formed, and at the start and end of the edge, there is a hypertube entrance with a power switch.
 Head over to the power switch at the end of the edge at node 1, pull out the network monitor and set the nickname of this power switch to 2.
@@ -137,7 +144,7 @@ _local CONNECTIONS = {1}_
 
 _local NAME = nil_
 
-# INSERT PHOTO HERE
+![Annotated image of previous image](https://i.imgur.com/AzwTz3a.jpg)
 
 ### Step 5
 Repeat step 4 for node 3 and node 4.
@@ -162,7 +169,9 @@ Since nodes 2, 3 and 4 all are degree's of 1, meaning we only have one edge (The
 
 ### Step 6
 Now that this is all done, our network should look something like this.
-# INSERT PHOTO
+
+![Finished network](https://i.imgur.com/ru5f78v.jpg)
+![Annotated image of above](https://i.imgur.com/Eg3Ed2x.jpg)
 
 We can now assign destinations, ideally, this would be done at the same time as we create our nodes, but for this tutorial, we do this last
 From our node graph image, we can see that nodes 2, 3 and 4 are all degrees of 1. This means that nodes 2, 3 and 4 can be destinations, which are connected together by node 1.
@@ -176,7 +185,9 @@ The large screen is best suited for a 3 wide 1 high screen, (Or 2 wide 1 high), 
 
 The panels must have 3 buttons, placed in specific locations (Photo below). The panel must also be named "Panel", and the sign must be named "Sign" with the network monitor.
 
-# INSERT PHOTO
+![Panel and Sign](https://i.imgur.com/HoKrPrn.jpg)
+![Large Screen](https://i.imgur.com/ttZsiwW.jpg)
+
 ### Step 7
 Once this is all done, make sure all computers are on, head to the main computer, turn the main computer off and on and then press the top right button on the panel. This should cause all computers to turn off then on.
 
@@ -186,7 +197,7 @@ If you are using a panel, then you need to click the left and right buttons to c
 
 ### Step 8
 Viola, our network is done.
-We can easily add more nodes by creating a new junction and edges, and renaming the corresponding VERTEX, CONNECTIONS and NAME information.
+We can easily add more nodes by creating a new junction and edges and renaming the corresponding VERTEX, CONNECTIONS and NAME information.
 This system will only work if everything is set up correctly, so please make sure you followed this tutorial carefully.
 
 
