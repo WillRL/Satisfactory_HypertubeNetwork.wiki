@@ -200,7 +200,7 @@ The panels must have 3 buttons, placed in specific locations (Photo below). The 
 ### Step 7
 Once this is all done, make sure all computers are on, head to the main computer, turn the main computer off and on and then press the top right button on the panel. This should cause all computers to turn off then on.
 
-If you are using a large screen, then on the right side, we have a list of all destinations. Simple hover over and click the desired destination, then click the "COMPUTER ROUTE" button on the right.
+If you are using a large screen, then on the right side, we have a list of all destinations. Simply hover over and click the desired destination, then click the "COMPUTER ROUTE" button on the right. The UP arrow button and the DOWN arrow button are used to navigate the list of destinations in case it exceeds the height of the screen.
 
 If you are using a panel, then you need to click the left and right buttons to cycle left and right through your destinations (Destination displayed on sign), once the desired location is selected, click the button in the middle of the panel to compute the route.
 
