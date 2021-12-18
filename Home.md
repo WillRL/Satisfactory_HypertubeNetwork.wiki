@@ -17,7 +17,7 @@ The degree of a vertex is the number of edges that connect to the vertex.
 ### Node Graph ([Graph Theory](https://en.wikipedia.org/wiki/Graph_theory))
 A node graph is simply a graph that consists of nodes and edges. A node graph can be used to map out a network. An example of this would be google maps, where each intersection is a node, and each road is an edge.
 
-![Node Graph Example - Taken from Wikipedia](https://en.wikipedia.org/wiki/Graph_theory#/media/File:6n-graf.svg)
+![Node Graph Example - Taken from Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/6n-graf.svg/1280px-6n-graf.svg.png)
 
 ## Brief
 The HyperTube network is a network that works based on a node graph. Where the nodes are collections of hypertube entrances, and the edges are the hypertube themselves. This system was born out of a need to create a hypertube system that can support super-speed travelling using hypertube accelerators.
