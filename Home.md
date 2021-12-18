@@ -171,7 +171,7 @@ _local CONNECTIONS = {1}_
 
 _local NAME = nil_
 
-Since nodes 2, 3 and 4 all are degree's of 1, meaning we only have one edge (The edge that connects to node 1)
+Since nodes 2, 3 and 4 all are degree's of 1, meaning we only have one edge (The edge that connects to node 1), nodes 2, 3 and 4 can be destination nodes. (Destinations nodes can be of any degree, it's just that it looks better when it's a degree of one.)
 
 ### Step 6
 Now that this is all done, our network should look something like this.
