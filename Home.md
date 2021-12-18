@@ -74,6 +74,7 @@ We can now set up our first node!
 To create a simple node, all we need to do is to create a junction, some examples are shown below.
 
 ![Degree 4 node (4 way junction)](https://i.imgur.com/w2H6kX2.jpg)
+
 ![Degree 10 node (10 way junction)](https://i.imgur.com/URQYEZo.jpg)
 
 One auxiliary computer is required for each node.
