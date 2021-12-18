@@ -78,6 +78,7 @@ The auxiliary computer must be connected to the main computer through a network 
 Each node must have a power switch for each edge (Each edge starts and ends at a hypertube entrance. In other words, each hypertube entrance must have a power switch connected to it)
 Each power switch needs to be connected to the auxiliary computer.
 
+
 Here is the 4-junction node again but with all the cables in view.
 # INSERT PHOTO HERE
 Now, we need to copy and paste the code from [AuxiliaryComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/AuxiliaryComputer_InGame.lua) into the computer.
@@ -122,6 +123,11 @@ Head over to the power switch at the end of the edge at node 1, pull out the net
 What this does, is that it lets the auxiliary computer at node 1 know that the power switch with the nickname of 2 corresponds to the edge that connects node 1 to node 2.
 
 This should be repeated for node 2 as well. As in, head over to the power switch at node 2, and rename that power switch to 1.
+
+In summary;
+The power switch's name must be named such that 
+a) Its name appears in the CONNECTION, as such, its name MUST be NUMBERS ONLY
+b) Its name is equal to the vertex it connects to. E.G If this power switch is connected to the entrance that goes to vertex 7, then the name of the power switch must be 7.
 
 The auxiliary computers code here should look like this at node 2
 
