@@ -51,6 +51,7 @@ Here is my network
 Once you have this, we can place down our main computer at our desired location and copy and paste in the code from [MainComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/MainComputer_InGame.lua). Take node of the first two non-comment lines here. 
 
 _AUX_SCREEN = false_
+
 _SIZE = 20_
 
 The first line is used to determine if we expect our destinations to use a large screen for destination selection.
@@ -83,7 +84,9 @@ Now, we need to copy and paste the code from [AuxiliaryComputer_InGame](https://
 
 Take note of the lines
 _local VERTEX = nil_
+
 _local CONNECTIONS = {}_
+
 _local NAME = nil_
 
 **VERTEX** is the number of this vertex.
@@ -96,7 +99,9 @@ Since this is our first node, VERTEX should be equal to 1.
 My configuration would be:
 
 _local VERTEX = 1_
+
 _local CONNECTIONS = {2, 3, 4}_
+
 _local NAME = nil_
 
 Once this is done, turn on the computer, then head over to the main computer, and in the console, there should be some information received from our new node!
@@ -120,7 +125,9 @@ This should be repeated for node 2 as well. As in, head over to the power switch
 The auxiliary computers code here should look like this at node 2
 
 _local VERTEX = 2_
+
 _local CONNECTIONS = {1}_
+
 _local NAME = nil_
 
 # INSERT PHOTO HERE
@@ -130,12 +137,16 @@ Repeat the same step for node 3 and node 4.
 
 For clarity, at node 3, the code should be
 _local VERTEX = 3_
+
 _local CONNECTIONS = {1}_
+
 _local NAME = nil_
 
 and node 4
 _local VERTEX = 4_
+
 _local CONNECTIONS = {1}_
+
 _local NAME = nil_
 
 Since nodes 2, 3 and 4 all are degree's of 1, meaning we only have one edge (The edge that connects to node 1)
