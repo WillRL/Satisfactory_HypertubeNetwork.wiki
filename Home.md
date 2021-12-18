@@ -185,7 +185,7 @@ We can now assign destinations, ideally, this would be done at the same time as 
 
 From our node graph image, we can see that nodes 2, 3 and 4 are all degrees of 1. This means that nodes 2, 3 and 4 can be destinations, which are connected together by node 1.
 
-So head over to node 2, we can now edit the NAME variable.
+So head over to nodes 2, 3 and 4, we can now edit the NAME variable.
 I will call node 2 "Home", node 3 "Iron Factory", and node 4 "Power Facility".
 Once I have named the nodes, I will now need to put down either a large screen or a panel and a sign depending on the AUX_SCREEN variable set at step 2.
 
