@@ -51,7 +51,7 @@ Here is my network
 ![My network](https://i.imgur.com/DAWxmxw.png)
 
 ### Step 2
-Once you have this, we can place down our main computer at our desired location and copy and paste in the code from [MainComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/MainComputer_InGame.lua). Take node of the first two non-comment lines here. 
+Once you have this, we can place down our main computer at our desired location and copy and paste in the code from [MainComputer_InGame](https://github.com/WillRL/Satisfactory_HypertubeNetwork/blob/master/MainComputer_InGame.lua). Take note of the first two non-comment lines here. 
 
 _AUX_SCREEN = false_
 
